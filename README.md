@@ -32,7 +32,7 @@ Open-weight local models took a major leap forward with Alibaba's release of **`
 On consumer hardware (Mac unified memory, local GPUs), 3B active parameters deliver high token speed. In practice, beyond basic syntax (`for`, `if`, classes), two recurring failure modes frequently degrade small-active-parameter local coding output:
 
 1. **Invented / Misremembered APIs:** Hallucinating non-existent method names, wrong parameter signatures, or outdated imports.
-2. **Version Drift & Language Traps:** Emitting deprecated syntax (e.g., `datetime.datetime.utcnow()` in Python 3.13, or safe `std::env::set_var()` calls that fail to compile in Rust 2024) and classic pitfalls (e.g., mutable default arguments `B006`, move errors `E0382`).
+2. **Version Drift & Language Traps:** Emitting deprecated syntax (e.g., `datetime.datetime.utcnow()`, deprecated since Python 3.12, or safe `std::env::set_var()` calls that fail to compile in Rust 2024) and classic pitfalls (e.g., mutable default arguments `B006`, move errors `E0382`).
 
 ### Why Not Just Stuff Raw Docs into a 1M Context Window?
 
